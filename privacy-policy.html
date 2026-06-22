@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ComPort — Gizlilik Politikası / Privacy Policy</title>
+<style>
+  body{max-width:760px;margin:40px auto;padding:0 18px;font:16px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#16243d}
+  h1{font-size:24px} h2{font-size:18px;margin-top:28px} code{background:#eef;padding:1px 5px;border-radius:4px}
+  .muted{color:#667}
+</style>
+</head>
+<body>
+<h1>ComPort — Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 22 Haziran 2026 · Geliştirici: PacketworksApps</p>
+
+<p>ComPort, ağ cihazlarına seri (USB) veya ağ üzerinden konsol erişimi sağlayan
+bir araçtır. Bu politika, uygulamanın hangi verileri işlediğini açıklar.</p>
+
+<h2>Topladığımız veriler</h2>
+<ul>
+  <li><b>Cihaz kimliği:</b> Uygulama, cihaza özel kararlı bir kimlik (Android
+  <code>ANDROID_ID</code>'den türetilir) üretir. Bu kimlik, cihazı sunucudaki
+  cihaz listesinde tanımlamak ve deneme/lisans durumunu takip etmek için kullanılır.
+  Kişisel kimliğinizle ilişkilendirilmez.</li>
+  <li><b>Konum (isteğe bağlı):</b> İzin verirseniz, cihaz adına şehir/il etiketi
+  eklemek için yaklaşık (kaba) konum kullanılır. Konum verisi saklanmaz; yalnızca
+  il adı türetilir. İzin vermezseniz uygulama çalışmaya devam eder.</li>
+  <li><b>Bağlantı ayarları:</b> Girdiğiniz sunucu adresi, port ve erişim
+  anahtarı (token) yalnızca cihazınızda saklanır.</li>
+</ul>
+
+<h2>Konsol verisi</h2>
+<p>Uygulama, konsol oturumu sırasında komut ve çıktı baytlarını cihazınız ile
+hedef ağ cihazı arasında (doğrudan ya da sizin yapılandırdığınız aracı sunucu
+üzerinden) iletir. Bu konsol içeriği uygulama tarafından <b>kaydedilmez</b> ve
+PacketworksApps'e gönderilmez.</p>
+
+<h2>Sunucu (broker)</h2>
+<p>Uzaktan erişim kullanıyorsanız, bağlantı sizin yapılandırdığınız aracı sunucu
+üzerinden geçer. Sunucu yalnızca cihaz kimliğini ve ilk görülme zamanını
+(deneme süresi için) tutar; konsol içeriğini saklamaz. Aktarım, kendinden imzalı
+sertifika ile TLS (wss) üzerinden şifrelenebilir.</p>
+
+<h2>Üçüncü taraflarla paylaşım</h2>
+<p>Verilerinizi satmıyor veya reklam amacıyla paylaşmıyoruz. Uygulama içinde
+reklam veya üçüncü taraf analiz/izleme yoktur.</p>
+
+<h2>Veri saklama ve silme</h2>
+<p>Cihaz ayarları cihazınızdadır; uygulamayı kaldırınca silinir. Sunucudaki cihaz
+kaydını sildirmek için sunucu yöneticisiyle iletişime geçebilirsiniz.</p>
+
+<h2>İletişim</h2>
+<p>Sorularınız için: <b>PacketworksApps</b> — ertugrul.erzin@gmail.com</p>
+
+<hr>
+<h1>ComPort — Privacy Policy (English)</h1>
+<p>ComPort is a tool for console access to network devices over serial (USB) or
+the network.</p>
+<p><b>Data we process:</b> a per-device stable identifier (derived from Android
+<code>ANDROID_ID</code>) to identify the device and track trial/license status;
+optional coarse location (only to derive a province label for the device name —
+not stored); and connection settings (server, port, token) stored only on your
+device.</p>
+<p><b>Console data</b> (commands/output) is relayed between your device and the
+target, optionally through a broker server you configure. It is not recorded by
+the app or sent to PacketworksApps. The broker only stores the device id and
+first-seen time (for the trial); it does not store console content.</p>
+<p>We do not sell your data or use ads or third-party tracking. App settings are
+removed when you uninstall the app.</p>
+<p>Contact: PacketworksApps — ertugrul.erzin@gmail.com</p>
+</body>
+</html>
