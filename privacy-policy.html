@@ -40,6 +40,11 @@ Google Play sürümünün işlediği verileri ve kontrollerinizi açıklar.</p>
   seçtiğiniz metin ve pano içeriği, uzaktan dokunma/tuş girdileri ve açıkça
   gönderip aldığınız dosyalar yalnız ilgili yerel ya da uzaktan destek işlevini
   sunmak için işlenir.</li>
+  <li><b>Kurumsal mesajlaşma:</b> Yazdığınız mesajlar, gönderdiğiniz resimler ve
+  dosyalar; seçtiğiniz operatöre veya operatörün iletişime izin verdiği diğer
+  uygulama kullanıcılarına teslim edilmek için kuruluşunuzun broker'ına
+  aktarılır. Mesaj içeriği teslim, çevrimdışı eşitleme ve kurumsal denetim için
+  şifreli olarak saklanabilir.</li>
   <li><b>Yerel ayarlar:</b> Broker adresi, port, token, terminal ayarları ve
   kaydettiğiniz bağlantılar cihazda tutulur. SSH kullanıcı adı ve parolası
   desteklenen cihazlarda Android Keystore tabanlı şifreli depoda saklanır.</li>
@@ -64,6 +69,13 @@ kullanır. İçerik reklam ağlarına, veri komisyoncularına veya üçüncü ta
 hizmetlerine gönderilmez; uygulamada reklam ve davranışsal takip SDK'sı yoktur.
 PacketworksApps verilerinizi satmaz.</p>
 
+<p>Kurumsal mesaj arşivi broker diskinde AES-256-GCM ile şifrelenir. Normal
+operatörler ve cihazlar yalnız yetkili oldukları görüşmeleri görebilir. Kuruluşun
+atanmış güvenlik denetçileri, mevzuat ve olay inceleme görevleri kapsamında mesaj
+arşivine erişebilir; bu erişimler değiştirilmeye karşı korumalı denetim kaydına
+yazılır. Bu nedenle kurumsal mesajlaşma uçtan uca şifreli bir tüketici sohbeti
+değil, denetimli kurumsal saklama modelidir.</p>
+
 <h2>Saklama</h2>
 <p>Varsayılan broker, canlı konum ve telemetriyi çevrimiçi cihaz kaydında geçici
 olarak tutar; ekran, konsol ve pano içeriğini varsayılan olarak kaydetmez. Cihaz
@@ -72,15 +84,24 @@ sunucuda kalabilir. Denetim günlüğü; oturum açma, ekran/aktarım açma, dos
 işlem sonucu gibi olay meta verilerini tutabilir, ancak ekran ya da konsol
 içeriğini içermez. Bir teknisyenin açıkça başlattığı yapılandırma yedeği veya
 sunucuya dosya aktarımı, silinene kadar broker'da saklanabilir. Kendi/kurumsal
-broker'ınızın yöneticisi farklı saklama süreleri belirleyebilir.</p>
+broker'ınızın yöneticisi farklı saklama süreleri belirleyebilir. Kurumsal mesaj,
+resim ve dosyalar kuruluşunuzun saklama politikası uygulanana veya yönetici
+tarafından silinene kadar şifreli arşivde kalabilir.</p>
 
-<h2>Silme ve kontrolleriniz</h2>
+<h2 id="account-deletion">Hesap, veri silme ve kontrolleriniz</h2>
+<p><b>COMPort Demo hesabınızı ve ilişkili verileri silmek için</b>
+<a href="mailto:routeportapp@gmail.com?subject=COMPort%20Demo%20hesap%20silme%20talebi">routeportapp@gmail.com</a>
+adresine, doğrulanmış hesap e-posta adresinizden kullanıcı adınızı yazarak talep
+gönderin. Talep doğrulandıktan sonra Demo hesabı, çalışma alanı, bağlı cihaz
+kayıtları, mesajlar ve yüklenen dosyalar silinir. Güvenlik, dolandırıcılık önleme
+ve yasal yükümlülükler için tutulması gereken sınırlı denetim kayıtları hesapla
+bağlantısı kesilerek yalnız gerekli süre boyunca saklanabilir.</p>
 <ul>
   <li>Android Ayarları'ndan konum, kamera ve erişilebilirlik izinlerini
   kaldırabilir; uygulamadan ekran paylaşımını ve broker bağlantısını
   durdurabilirsiniz.</li>
   <li>Uygulamayı kaldırmak cihazdaki yerel ayarları ve kimlik bilgilerini siler.</li>
-  <li>Broker'daki cihaz, lisans, yedek, dosya ve denetim kayıtları için broker
+  <li>Broker'daki cihaz, lisans, mesaj, yedek, dosya ve denetim kayıtları için broker
   yöneticinize başvurun. PacketworksApps tarafından yönetilen bir broker
   kullanıyorsanız cihaz kimliğinizle aşağıdaki e-posta adresine silme talebi
   gönderebilirsiniz.</li>
@@ -88,7 +109,7 @@ broker'ınızın yöneticisi farklı saklama süreleri belirleyebilir.</p>
 
 <h2>İletişim</h2>
 <p>Gizlilik soruları ve silme talepleri: <b>PacketworksApps</b> —
-<a href="mailto:ertugrul.erzin@gmail.com">ertugrul.erzin@gmail.com</a></p>
+<a href="mailto:routeportapp@gmail.com">routeportapp@gmail.com</a></p>
 
 <hr>
 <h1>ComPort — Privacy Policy (English)</h1>
@@ -117,6 +138,11 @@ management through a ComPort broker selected by you or your organization.</p>
   frames, text you select, clipboard content, remote touch/key input, and files
   you explicitly send or receive are processed only to provide the selected
   local or remote-support feature.</li>
+  <li><b>Enterprise messaging:</b> messages you write and images or files you send
+  are transferred to your organization's broker for delivery to the selected
+  operator or to another app user whose communication has been authorized by an
+  operator. Content may be stored encrypted for delivery, offline synchronization,
+  and organizational compliance review.</li>
   <li><b>Local settings:</b> broker address, port, token, terminal settings, and
   saved connections remain on the device. SSH usernames and passwords use
   Android Keystore-backed encrypted storage where supported.</li>
@@ -140,6 +166,13 @@ Content is not sent to advertising networks, data brokers, or third-party
 analytics; the app contains no advertising or behavioural-tracking SDK.
 PacketworksApps does not sell your data.</p>
 
+<p>The enterprise message archive is encrypted at rest on the broker with
+AES-256-GCM. Operators and devices can see only conversations they are authorized
+to access. Designated organizational security auditors may access the archive for
+compliance and incident investigation, and that access is written to a
+tamper-evident audit log. Enterprise messaging therefore uses a supervised
+enterprise-retention model rather than consumer end-to-end encryption.</p>
+
 <h2>Retention</h2>
 <p>The default broker keeps live location and telemetry temporarily in the online
 device record and does not record screen, console, or clipboard content by
@@ -148,20 +181,29 @@ for security and licensing. Audit logs may retain event metadata such as login,
 opening a screen/transfer session, file name, and outcome, but not screen or
 console content. A configuration backup or server-side file transfer explicitly
 started by a technician may remain until deleted. Administrators of self-hosted
-or organizational brokers may define different retention periods.</p>
+or organizational brokers may define different retention periods. Enterprise
+messages, images, and files may remain in the encrypted archive until the
+organization's retention policy is applied or an administrator deletes them.</p>
 
-<h2>Deletion and your controls</h2>
+<h2 id="account-deletion-en">Account/data deletion and your controls</h2>
+<p><b>To delete your COMPort Demo account and associated data,</b> email
+<a href="mailto:routeportapp@gmail.com?subject=COMPort%20Demo%20account%20deletion%20request">routeportapp@gmail.com</a>
+from the verified account email address and include your username. Once the
+request is verified, the Demo account, workspace, linked device records,
+messages, and uploaded files are deleted. Limited audit records required for
+security, fraud prevention, or legal obligations may be disassociated from the
+account and retained only for the necessary period.</p>
 <ul>
   <li>Revoke location, camera, or accessibility permissions in Android Settings;
   stop screen sharing or disconnect the broker in the app.</li>
   <li>Uninstalling the app removes local settings and credentials from the device.</li>
-  <li>Ask your broker administrator to remove server-side device, license, backup,
+  <li>Ask your broker administrator to remove server-side device, license, message, backup,
   file, and audit records. For a PacketworksApps-managed broker, email the address
   below with your device ID.</li>
 </ul>
 
 <h2>Contact</h2>
 <p>Privacy questions and deletion requests: <b>PacketworksApps</b> —
-<a href="mailto:ertugrul.erzin@gmail.com">ertugrul.erzin@gmail.com</a></p>
+<a href="mailto:routeportapp@gmail.com">routeportapp@gmail.com</a></p>
 </body>
 </html>
